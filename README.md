@@ -1,28 +1,24 @@
 # Noham Ouazine
 
-16. I build brains for machines.
+I'm 16 and I build brains for robots. I live in Touraine, France, and study remotely so I can work on it every day.
 
-A language model first, now neurons on a chip. The goal is a small brain that a robot can carry on a battery.
+My goal is a robot brain that runs on its own chip, with no cloud.
 
-## What I'm building
+## Work
 
-| Project | What it is | State |
-|---|---|---|
-| **Vertigo 3** | A small language model that answers in French. 98 MB, runs in a browser tab, shows its source. [Code](https://github.com/nohamouazine/vertigo), [demo](https://huggingface.co/spaces/nohamouazine/vertigo-3-demo) | Public |
-| **Vertigo 4** | The next version, four times larger. Holds a conversation and is learning to write code | Trained, being tested |
-| **Klein Reflex** | My first chip. Two spiking neurons in Verilog that inhibit each other: the stronger side wins and plays a low or high sound on a buzzer. Made through Hack Club's chip program. [Code](https://github.com/nohamouazine/tt-neurone), [write-up](https://neuron-website-lime.vercel.app/), [3D view](https://noham.is-a.dev/tt-neurone/) | Tested on a real FPGA, tapeout Dec 16 |
+**[Klein Reflex](https://github.com/nohamouazine/tt-neurone)**, my first chip. Two spiking neurons I wrote in Verilog. When one fires, it brakes the other, and a buzzer tells which side won. Tested on a real FPGA, then sent to fabrication with Tiny Tapeout in December 2026.
+[Write-up](https://neuron-website-lime.vercel.app/) / [3D view](https://noham.is-a.dev/tt-neurone/)
 
-I work on [ParadoxalAI](https://paradoxalai.com) with [Reel](https://github.com/Vyn042). We train our own models on free cloud GPUs.
+**[Vertigo](https://github.com/nohamouazine/vertigo)**, my own French language models, trained with my own code. Vertigo 4 has 388M parameters and wins 57% of blind duels against Llama 3.2 1B. Vertigo 3 runs in a browser tab.
+[Weights](https://huggingface.co/nohamouazine/vertigo-4) / [Demo](https://huggingface.co/spaces/nohamouazine/vertigo-3-demo)
 
-## About
+**Robot arm.** An SO-101 arm that learns tasks from my demonstrations, then learns its own body. Starting in January 2027.
 
-- Touraine, France
-- 10th grade, remote
-- Learning now: robotics, PyTorch, the maths behind models
+## Now
 
-## Find me
+- Learning robotics, PyTorch and the maths behind models
+- Next: a robot arm that learns a task by itself
 
-- [noham.is-a.dev](https://noham.is-a.dev)
-- [X](https://x.com/nohamouazine)
-- [Hugging Face](https://huggingface.co/nohamouazine)
-- noham@weareparis.eu
+## Contact
+
+[noham.is-a.dev](https://noham.is-a.dev) / [X](https://x.com/nohamouazine) / [Hugging Face](https://huggingface.co/nohamouazine) / noham@weareparis.eu
